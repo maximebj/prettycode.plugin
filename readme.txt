@@ -1,8 +1,8 @@
 === PrettyCode • Code syntax highlighting with CodeMirror ===
 Contributors:      Maxime BJ
 Tags:              block
-Tested up to:      6.9
-Stable tag:        2.0.2
+Tested up to:      7.2
+Stable tag:        2.0.3
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,11 @@ Yep! The public repository is right here: https://github.com/maximebj/prettycode
 == Screenshots ==
 
 == Changelog ==
+
+= 2.0.3 =
+* Fixed characters like & being displayed as HTML entities in some snippets
+* Fixed shortcodes being executed inside snippets
+* Tested up to WordPress 7.2
 
 = 2.0.2 =
 * Fixed build
